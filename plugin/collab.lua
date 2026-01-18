@@ -9,7 +9,3 @@ end
 local function default_bridge_script()
   return plugin_root() .. "/js/nvim_bridge.js"
 end
-
-pcall(function()
-  require("collab").setup()
-end)
